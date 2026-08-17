@@ -1,0 +1,21 @@
+Product_ID,Product_Name,Category,Brand,Price,Stock,Warranty,Rating
+P001,Dell Laptop 1,Laptop,Dell,65000,12,12,4.5
+P002,HP Laptop 1,Laptop,HP,58000,8,12,4.3
+P003,Lenovo ThinkPad,Laptop,Lenovo,72000,6,24,4.6
+P004,Samsung Galaxy S24,Mobile,Samsung,74999,15,12,4.7
+P005,iPhone 15,Mobile,Apple,69900,10,12,4.6
+P006,Sony WH-1000XM5,Headphones,Sony,29990,20,12,4.8
+P007,JBL Tune 770NC,Headphones,JBL,7999,25,12,4.4
+P008,Samsung Galaxy Tab S9,Tablet,Samsung,61999,7,12,4.5
+P009,Apple iPad 10th Gen,Tablet,Apple,38900,9,12,4.6
+P010,Logitech MX Master 3S,Accessories,Logitech,8995,30,12,4.7
+P011,Dell Wireless Keyboard,Accessories,Dell,2499,35,12,4.3
+P012,HP Wireless Mouse,Accessories,HP,1299,40,12,4.2
+P013,Acer Aspire 5,Laptop,Acer,52000,11,12,4.1
+P014,OnePlus 12,Mobile,OnePlus,64999,14,12,4.5
+P015,Sony Bravia 55 Inch,Television,Sony,79990,5,24,4.7
+P016,LG 55 Inch OLED,Television,LG,104990,4,24,4.8
+P017,Canon EOS R50,Camera,Canon,68990,6,24,4.6
+P018,Nikon Z50,Camera,Nikon,82990,5,24,4.5
+P019,Amazon Echo Dot,Smart Home,Amazon,5499,18,12,4.4
+P020,Google Nest Mini,Smart Home,Google,4999,16,12,4.3

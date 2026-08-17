@@ -1,0 +1,16 @@
+Order_ID,Customer_Name,Product_ID,Product_Name,Quantity,Order_Date,Order_Status,Expected_Delivery,City
+ORD0001,Ava,P001,Dell Laptop 1,1,2026-08-01,Delivered,2026-08-05,Chennai
+ORD0002,Mia,P006,Sony WH-1000XM5,2,2026-08-02,Shipped,2026-08-09,Bengaluru
+ORD0003,Emily,P004,Samsung Galaxy S24,1,2026-08-03,Processing,2026-08-11,Hyderabad
+ORD0004,John,P010,Logitech MX Master 3S,1,2026-08-03,Delivered,2026-08-06,Mumbai
+ORD0005,Sophia,P008,Samsung Galaxy Tab S9,1,2026-08-04,Shipped,2026-08-10,Pune
+ORD0006,Daniel,P005,iPhone 15,1,2026-08-04,Processing,2026-08-12,Delhi
+ORD0007,Olivia,P007,JBL Tune 770NC,2,2026-08-05,Delivered,2026-08-07,Coimbatore
+ORD0008,Ava,P002,HP Laptop 1,1,2026-08-05,Shipped,2026-08-09,Chennai
+ORD0009,William,P013,Acer Aspire 5,1,2026-08-06,Processing,2026-08-13,Kochi
+ORD0010,Emma,P009,Apple iPad 10th Gen,1,2026-08-06,Delivered,2026-08-08,Madurai
+ORD0011,James,P014,OnePlus 12,1,2026-08-07,Shipped,2026-08-11,Bengaluru
+ORD0012,Isabella,P015,Sony Bravia 55 Inch,1,2026-08-07,Processing,2026-08-14,Hyderabad
+ORD0013,Lucas,P017,Canon EOS R50,1,2026-08-07,Shipped,2026-08-12,Pune
+ORD0014,Amelia,P012,HP Wireless Mouse,3,2026-08-08,Processing,2026-08-15,Chennai
+ORD0015,Henry,P019,Amazon Echo Dot,2,2026-08-08,Confirmed,2026-08-12,Coimbatore
